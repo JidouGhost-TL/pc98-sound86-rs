@@ -1,0 +1,22 @@
+[package]
+name = "pc98-sound86"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of the NEC PC-9801-86 Sound Board (ID/unlock, 32 KiB 16-bit stereo PCM FIFO, volume mixer) and motherboard 8253 PIT beeper"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/pc98-sound86-rs"
+homepage = "https://github.com/JidouGhost-TL/pc98-sound86-rs"
+keywords = ["pc98", "pc9801", "sound86", "audio", "emulator"]
+categories = ["multimedia::audio", "emulators", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dev-dependencies]
